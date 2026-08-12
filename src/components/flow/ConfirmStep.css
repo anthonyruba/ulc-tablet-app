@@ -1,0 +1,43 @@
+.confirm-step {
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 0 32px 64px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.confirm-step-title {
+  color: var(--color-base);
+  margin: 0;
+}
+
+.confirm-card {
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-background);
+  padding: 8px 24px;
+}
+
+.confirm-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--color-border);
+  color: var(--color-base);
+}
+
+.confirm-row:last-child {
+  border-bottom: none;
+}
+
+.confirm-label {
+  color: var(--color-base-mid);
+}
+
+.confirm-submit {
+  width: 100%;
+}

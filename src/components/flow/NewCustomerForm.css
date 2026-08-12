@@ -1,0 +1,37 @@
+.new-customer-form {
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.new-customer-heading h2 {
+  color: var(--color-base);
+  margin: 0 0 4px;
+}
+
+.new-customer-heading p {
+  color: var(--color-base-mid);
+  margin: 0;
+}
+
+.new-customer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+@media (max-width: 640px) {
+  .new-customer-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.new-customer-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+}

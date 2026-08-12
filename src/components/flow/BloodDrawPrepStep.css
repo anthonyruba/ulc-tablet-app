@@ -1,0 +1,162 @@
+.prep-step {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 32px 64px;
+  box-sizing: border-box;
+}
+
+.prep-onscreen {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.prep-title {
+  color: var(--color-base);
+  margin: 0;
+  text-wrap: balance;
+}
+
+.prep-subtitle {
+  color: var(--color-base-mid);
+  margin: 0 0 4px;
+}
+
+.prep-tip {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 20px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-background);
+}
+
+.prep-tip-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--color-primary-light);
+  color: var(--color-primary-foreground);
+}
+
+.prep-tip-body p {
+  margin: 0;
+}
+
+.prep-tip-body p:first-child {
+  color: var(--color-base);
+  margin-bottom: 4px;
+}
+
+.prep-tip-body p:last-child {
+  color: var(--color-base-mid);
+}
+
+.prep-checklist-card {
+  padding: 20px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-background-light);
+}
+
+.prep-checklist-title {
+  color: var(--color-base);
+  margin: 0 0 16px;
+}
+
+.prep-checklist {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.prep-checklist-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--color-base);
+}
+
+.prep-checklist-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--color-background);
+  border: 1px solid var(--color-border);
+  color: var(--color-base);
+}
+
+.prep-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.prep-printable {
+  display: none;
+}
+
+@media print {
+  .prep-onscreen {
+    display: none;
+  }
+
+  .prep-printable {
+    display: block;
+    color: #000;
+    font-family: var(--font-secondary);
+  }
+
+  .prep-printable h1 {
+    font-family: var(--font-primary);
+    font-size: 24px;
+    margin: 0 0 4px;
+  }
+
+  .prep-printable-org {
+    margin: 0 0 24px;
+    color: #444;
+  }
+
+  .prep-printable-fields {
+    margin: 0 0 32px;
+  }
+
+  .prep-printable-fields div {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px solid #ccc;
+    padding: 10px 0;
+  }
+
+  .prep-printable-fields dt {
+    font-weight: 600;
+  }
+
+  .prep-printable-fields dd {
+    margin: 0;
+  }
+
+  .prep-printable-blank {
+    width: 60%;
+    border-bottom: 1px solid #999;
+  }
+
+  .prep-printable-signature {
+    margin-top: 48px;
+  }
+}

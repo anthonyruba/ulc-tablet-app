@@ -1,0 +1,80 @@
+.account-step {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 32px 64px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.account-step-title {
+  color: var(--color-base);
+  margin: 0;
+}
+
+.account-step-subtitle {
+  color: var(--color-base-mid);
+  margin: 0 0 8px;
+}
+
+.account-results {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-result-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background: var(--color-background);
+}
+
+.account-result-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  color: var(--color-base);
+}
+
+.account-result-meta {
+  color: var(--color-base-mid);
+}
+
+.account-no-match {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 24px;
+  border: 1px dashed var(--color-border);
+  border-radius: var(--radius-sm);
+  margin-top: 8px;
+}
+
+.account-no-match p {
+  color: var(--color-base-mid);
+  margin: 0;
+}
+
+.account-add-link {
+  align-self: flex-start;
+  background: none;
+  border: none;
+  color: var(--color-base-mid);
+  cursor: pointer;
+  padding: 4px 0;
+  margin-top: 4px;
+}
+.account-add-link:hover {
+  color: var(--color-base);
+  text-decoration: underline;
+}

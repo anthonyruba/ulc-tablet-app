@@ -1,0 +1,77 @@
+.flow-header {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto 32px;
+  padding: 32px 32px 0;
+  box-sizing: border-box;
+}
+
+.flow-header-top {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.flow-back {
+  background: none;
+  border: none;
+  font-family: var(--font-secondary);
+  font-size: 14px;
+  color: var(--color-base-mid);
+  cursor: pointer;
+  padding: 8px 0;
+}
+.flow-back:hover {
+  color: var(--color-base);
+}
+
+.flow-title {
+  color: var(--color-base);
+  margin: 0;
+}
+
+.flow-steps {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  margin: 0;
+  padding: 0 0 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.flow-step {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--color-base-mid);
+}
+
+.flow-step-index {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--color-border);
+  color: var(--color-base-mid);
+  font-family: var(--font-secondary);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.flow-step-active .flow-step-index {
+  background: var(--color-primary);
+  color: var(--color-primary-foreground);
+}
+
+.flow-step-done .flow-step-index {
+  background: var(--color-success);
+  color: #fff;
+}
+
+.flow-step-active .flow-step-label,
+.flow-step-done .flow-step-label {
+  color: var(--color-base);
+}
